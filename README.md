@@ -1,36 +1,6 @@
-# Hi, I'm Raju 👋
-
-💻 Aspiring Full Stack Developer  
-🚀 Currently learning React, Node.js, Express & MongoDB  
-📚 Building projects and improving my skills daily  
-
----
-
-## 🛠 Skills
-- HTML
-- CSS
-- JavaScript
-- React
-- Node.js
-- Express.js
-- MongoDB
-- Git & GitHub
-
----
-
-## 🚀 Projects
-- Notes Application
-- Portfolio Website
-- Authentication System
-- Task Manager
-
----
-
-## 🎯 Goals
-- Become a professional full stack developer
-- Build secure web applications
-- Get a software developer job
-
----
-
-Thanks for visiting my profile!
+![HTML](https://img.shields.io/badge/HTML-orange?style=for-the-badge&logo=html5)
+![CSS](https://img.shields.io/badge/CSS-blue?style=for-the-badge&logo=css3)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow?style=for-the-badge&logo=javascript)
+![React](https://img.shields.io/badge/React-black?style=for-the-badge&logo=react)
+![Node.js](https://img.shields.io/badge/Node.js-green?style=for-the-badge&logo=node.js)
+![MongoDB](https://img.shields.io/badge/MongoDB-darkgreen?style=for-the-badge&logo=mongodb)
